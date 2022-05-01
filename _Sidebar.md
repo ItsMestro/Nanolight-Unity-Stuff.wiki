@@ -1,13 +1,11 @@
-# Nanolight Assets
-
-## General
+**General**
 
 - [Home / Links](/Home)
 
-### Paid Assets
+**Paid Assets**
 
 - [Harness](/Harness)
 
-### Free Assets
+**Free Assets**
 
 - [Shaders](/Shaders)
