@@ -1,11 +1,11 @@
 **General**
 
-- [Home / Links](/Home)
+- [Home / Links](./Home)
 
 **Paid Assets**
 
-- [Harness](/Harness)
+- [Harness](./Harness)
 
 **Free Assets**
 
-- [Shaders](/Shaders)
+- [Shaders](./Shaders)
