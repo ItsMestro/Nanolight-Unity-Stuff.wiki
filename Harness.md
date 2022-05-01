@@ -3,7 +3,7 @@
 This page is for information and setup of my harness asset available for purchase on gumroad.  
 > Some amount of experience with unity is expected but I try to be as thorough as possible.
 
-If you still got questions or need help with the asset you can find me in my discord server linked at the bottom.
+If you still got questions or need help with the asset you can find me in my discord server linked on the [home page](./Home).
 
 ## Included Files
 
