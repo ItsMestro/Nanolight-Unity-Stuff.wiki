@@ -154,4 +154,4 @@ To have your textures scroll you need to have a custom FX controller. You also n
 2. Add a new animation state and drag the included `Harness Texture Scroll` animation into it's `Motion` field.
 3. To change the speed, change the `Speed` value of the animation state.
 4. Done!
-    > You could also make it a toggle but putting the animation file into the `On` state of your toggle.
+    > You could also make it a toggle by putting the animation file into the `On` state of your toggle.
