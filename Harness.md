@@ -3,11 +3,13 @@
 This page is for information and setup of my harness asset available for purchase on gumroad.  
 > Some amount of experience with unity is expected but I try to be as thorough as possible.
 
+> Images used in these docs were taking with the rantichi in mind. It will mostly be the same for other models but some things might be missing or look a little different.
+
 If you still got questions or need help with the asset you can find me in my discord server linked on the [home page](./Home).
 
 ## Included Files
 
-- 2 variants of the harness.
+- 2 variants of the harness. (Possibly more for stuff like tail and no tail)
   - Single material. *(Recommended)*
   > More optimized and what the example materials are designed for. Should be used unless you have very specific material needs.
   - Four separate materials.
@@ -41,7 +43,7 @@ There's two ways to attach the harness to your avatar.
 4. Hold Shift while clicking and dragging the harness under the same armature as your model then delete the leftover armature.
 
     ![Blender Reparent Mesh](img/Harness/Blender-Reparent-Mesh.png)
-5. Export the model as `.fbx` back into your unity project. Make sure to disable `Add Leaf Bones` under `Armature` in the export settings.
+5. Export the model as `.fbx` back into your unity project. Make sure to **disable** `Add Leaf Bones` under `Armature` in the export settings.
     > In case you save the model as a new `.fbx` file don't forget to mirror the import settings of the old file.
 
     ![Blender FBX Export](img/Harness/Blender-Export.png)
@@ -100,7 +102,7 @@ To adjust the included textures you need some kind of photo editing software. Ph
 ### Color
 
 1. Open the `BaseColor_Color` and `Emission_Color` textures.
-    > These will be be very low resolution but that's inteded.
+    > These will be be very low resolution but that's intended.
 2. Go to the layer under the `Color Strap` and change its fill color to whatever you want for both files.
 3. Save both and go back into unity to see your new textures.
 
@@ -120,7 +122,7 @@ This just uses the Gradient method above to create a rainbow. No real point in c
 1. Open the `BaseColor_Texture` and `Emission_Texture` textures.
 2. If you'd only like to change the color, go to the `Hue/Saturation` layer and change the `Hue`.
 3. To add your own custom texture, disable the `Hue/Saturation` and `Black & White` layers along with the `Star Sky` layer.
-4. Drag your texture into the arboard and adjust the scale and size to your liking. Also make sure its layer is under the `Color Strip` folder.
+4. Drag your texture into the artboard and adjust the scale and size to your liking. Also make sure its layer is under the `Color Strip` folder.
 5. Do the same adjustment to both files then save both and go back into unity to see your new textures.
 
 > You can use the `Hue/Saturation` and `Black & White` layer trick on a custom texture too if you'd like to customize its color.
@@ -151,7 +153,7 @@ The Colored Strap portion is laid out so that the color at the top will graduall
 To have your textures scroll you need to have a custom FX controller. You also need to be using the VRC Mobile materials provided with your harness.
 
 1. Create a new layer in your FX Controller. Make sure to set its weight to 1.
-2. Add a new animation state and drag the included `Harness Texture Scroll` animation into it's `Motion` field.
+2. Right click and add a new animation state then drag the included `Harness Texture Scroll` animation into it's `Motion` field.
 3. To change the speed, change the `Speed` value of the animation state.
 4. Done!
     > You could also make it a toggle by putting the animation file into the `On` state of your toggle.
