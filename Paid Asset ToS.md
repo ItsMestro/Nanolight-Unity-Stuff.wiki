@@ -1,7 +1,7 @@
 # Terms
 
 General terms of service (ToS) for my paid assets.  
-Updated as of `2023-12-07`
+> Updated as of `2023-12-07`
 
 ---
 
